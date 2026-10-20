@@ -29,3 +29,8 @@ Main reading reference: *A Simple Guide to the Prophet’s Prayer*, Abu Khadeeja
 Qur’an 1:1–7 and 112:1–4: ar-uthmani-hafs text and Muhammad A. S. Abdel Haleem’s English translation (en-abdel-haleem), retrieved through quran.ai on 2026-10-11. Short passages are attributed study excerpts. Transliteration and non-Qur’an English meanings are editorial reading aids.
 
 Offline city search reuses the native app’s adapted GeoNames snapshot, retrieved 2026-10-01, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: [GeoNames](https://www.geonames.org/), cities15000 and countryInfo. Selection, alias limits, and ordering are performed by tools/build_city_directory.py. Coordinates are approximate reference points, not device locations. GeoNames does not endorse Salah.
+
+
+## Arabic reading fonts
+
+Amiri Quran and DigitalKhatt IndoPak are bundled locally under the SIL Open Font License 1.1. The full notices and original sources are in [fonts/LICENSES.txt](./fonts/LICENSES.txt). These preferences change lettering only; the verified Arabic text remains unchanged.

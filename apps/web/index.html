@@ -29,6 +29,8 @@
   <meta name="twitter:image:alt" content="Salah — prayer, with clarity and care, beside a prayer mat and a person in prayer.">
   <link rel="stylesheet" href="./style.css">
   <link rel="stylesheet" href="./learn.css">
+  <link rel="stylesheet" href="./reading.css">
+  <script type="module" src="./reading.js"></script>
   <script type="module" src="./learn.js"></script>
 </head>
 <body>
@@ -36,7 +38,7 @@
   <div class="page">
     <header class="masthead">
       <a class="wordmark" href="./" aria-label="Salah home"><svg class="shared-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="35" cy="17" r="3"/><path d="M16 14h12l3 2M28 15l-5 11h-4M16 14l3 11v9h-5"/><path d="M5 35h35l3 8H8Z"/><path d="M30 41v-2l3-2 3 2v2" stroke-width="1.1"/></g></svg> salah<span class="wordmark-dot">.</span></a>
-      <span class="edition">A QUIET COMPANION <span aria-hidden="true">/</span> SIRAT</span>
+      <div class="masthead-tools"><span class="edition">A QUIET COMPANION <span aria-hidden="true">/</span> SIRAT</span><button id="open-reading-settings" class="reading-settings-button" type="button" aria-label="Reading settings" title="Reading settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h7m4 0h5M4 12h3m4 0h9M4 18h9m4 0h3"/><circle cx="13" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="15" cy="18" r="2"/></svg></button></div>
     </header>
     <nav class="collection-trail" aria-label="Sirat app collection"><a href="https://sirat-apps.pages.dev/" aria-label="Explore all apps in Sirat"><svg class="collection-trail-mark" viewBox="0 0 34 38" fill="none" aria-hidden="true"><path d="M4 34V18a13 13 0 0 1 26 0v16M10 34V18a7 7 0 0 1 14 0v16" stroke="currentColor" stroke-width="1.5"/><path d="M1 34h32" stroke="currentColor"/></svg><span class="collection-trail-copy"><strong>Part of Sirat</strong><small>Prayer, remembrance &amp; more</small></span><span class="collection-trail-action">Explore all apps<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h10m-4-4 4 4-4 4"/></svg></span></a></nav>
     <nav class="app-nav" aria-label="Salah sections">
@@ -144,6 +146,14 @@
     </main>
     <footer><span>Prayer, with clarity and care. <a href="./THIRD-PARTY.md">Data &amp; library notices</a></span><span>Made with care by Shoaib. <a href="#sources">Sources &amp; approach</a>.</span><a class="collection-footer-link" href="https://sirat-apps.pages.dev/">Explore the Sirat collection<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h10m-4-4 4 4-4 4"/></svg></a></footer>
   </div>
+  <dialog id="reading-settings" class="reading-settings" aria-labelledby="reading-settings-title">
+    <div class="reading-settings-head"><h2 id="reading-settings-title">Reading settings</h2><button id="close-reading-settings" class="reading-close" type="button" aria-label="Close reading settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <p class="reading-settings-intro">Choose the lettering that feels familiar.</p>
+    <div class="reading-style-row"><label for="arabic-style">Arabic reading style</label><select id="arabic-style" aria-describedby="arabic-style-note"><option value="uthmani">Uthmani</option><option value="indopak">IndoPak</option></select></div>
+    <p id="arabic-style-preview" class="arabic" lang="ar" dir="rtl"></p>
+    <p id="arabic-style-note" class="reading-style-note">The Arabic wording stays the same.</p>
+    <p id="reading-save-status" class="reading-save-status" role="status">Saved in this browser for Salah.</p>
+  </dialog>
   <noscript><p class="no-script">Enable JavaScript for the interactive learning companion and local calculation. You can also <a href="https://abukhadeejah.com/prophets-prayer-beginners-illustrations/">read the original prayer guide</a>.</p></noscript>
 <!-- Cookie-free aggregate visit analytics; no saved app data is sent. -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"1eaac5c47a2e4c8ba9aeb4cc44212237"}'></script>
