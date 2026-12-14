@@ -26,7 +26,10 @@
   <title>Sirat — a path for prayer and remembrance</title>
   <link rel="icon" href="./app-icon.png" type="image/png" sizes="512x512">
   <link rel="apple-touch-icon" href="./app-icon.png">
+  <link rel="manifest" href="./manifest.webmanifest">
   <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./install.css">
+  <script src="./install.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#spaces">Skip to the apps</a>
@@ -41,9 +44,14 @@
         <div class="hero-copy">
           <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span> MADE WITH CARE BY SHOAIB</p>
           <h1 id="page-title">A little room<br>for what <em>matters.</em></h1>
-          <p class="hero-description">A path for prayer and remembrance. Come as you are; take the time you need.</p>
-          <p class="name-note"><span lang="ar" dir="rtl">صِرَاط</span><span aria-hidden="true"> · </span>A path to begin again.</p>
-          <div class="hero-destinations"><a href="https://return-istighfar.pages.dev/">Open Return <svg class="ui-arrow arrow-diagonal" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a><a href="https://salah-prayer.pages.dev/">Explore Salah <svg class="ui-arrow arrow-diagonal" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a></div><p class="hero-footnote">Two small apps. One thoughtful beginning.</p>
+          <p class="hero-description">Whether you’re finding your way back or learning where to begin, take one small step toward Allah today.</p>
+          <p class="hero-reminder">“I am near. I respond to those who call Me.” <a href="https://quran.com/al-baqarah/186/translation/en-haleem" aria-label="Read Qur’an 2:186, translated by M. A. S. Abdel Haleem">Qur’an 2:186 <span>· Excerpt</span></a></p>
+          <nav class="hero-destinations" aria-label="Choose your next step">
+            <a href="https://return-istighfar.pages.dev/#home">Seek forgiveness <svg class="ui-arrow arrow-diagonal" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+            <a href="https://salah-prayer.pages.dev/#learn">Learn to pray <svg class="ui-arrow arrow-diagonal" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+            <a href="https://salah-prayer.pages.dev/#times">Check prayer times <svg class="ui-arrow arrow-diagonal" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+          </nav>
+          <button class="app-install" type="button" data-app-install aria-haspopup="dialog" aria-controls="install-help">Install Sirat</button>
         </div>
         <div class="hero-art" aria-hidden="true">
           <svg viewBox="0 0 440 500" role="presentation">
@@ -60,11 +68,11 @@
         </div>
       </section>
 
-      <section class="mercy-note" aria-label="A Qur’anic reminder of hope">
+      <section class="mercy-note" aria-label="A Qur’anic supplication for guidance">
         <span class="mercy-ornament" aria-hidden="true">✦</span>
-        <blockquote>“Do not despair of God’s <em>mercy.</em>”</blockquote>
-        <p><a href="https://quran.com/39:53?translations=85" target="_blank" rel="noopener noreferrer">Qur’an 39:53 · M. A. S. Abdel Haleem ↗</a></p>
-        <span class="mercy-caption">A reminder to hope, return, and take the next good step.</span>
+        <blockquote>“Guide us to the <em>straight path</em>”</blockquote>
+        <p><a href="https://quran.com/al-fatihah/6/translation/en-haleem" target="_blank" rel="noopener noreferrer">Qur’an 1:6 · M. A. S. Abdel Haleem ↗</a></p>
+        <span class="mercy-caption">A dua for guidance that we return to in prayer.</span>
       </section>
 
       <section class="spaces" id="spaces" aria-labelledby="spaces-title">
@@ -89,15 +97,15 @@
             </div>
           </a>
 
-          <a class="space-card salah-card" href="https://salah-prayer.pages.dev/" aria-label="Open Salah, a prayer-time research preview">
+          <a class="space-card salah-card" href="https://salah-prayer.pages.dev/#learn" aria-label="Open Salah, a companion for learning to pray and checking prayer times">
             <div class="card-topline"><span>02 / PRAYER</span><span class="card-arrow" aria-hidden="true"><svg class="ui-arrow arrow-diagonal" viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span></div>
             <div class="card-art salah-art" aria-hidden="true"><svg class="shared-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="35" cy="17" r="3"/><path d="M16 14h12l3 2M28 15l-5 11h-4M16 14l3 11v9h-5"/><path d="M5 35h35l3 8H8Z"/><path d="M30 41v-2l3-2 3 2v2" stroke-width="1.1"/></g></svg>
             </div>
             <div class="card-copy">
               <p class="card-kicker">PRAYER, WITH CLARITY AND CARE</p>
               <h3>Salah<span class="period">.</span></h3>
-              <p>Explore prayer times for a chosen place and day, with clear explanations of the settings behind them.</p>
-              <span class="card-details">Prayer times <span aria-hidden="true">/</span> Calculated on your device</span><span class="preview-note">Development preview · independent review still open</span>
+              <p>Learn the movements and words of prayer at your own pace, or find today’s estimated prayer times for your city.</p>
+              <span class="card-details">Learn to pray <span aria-hidden="true">/</span> Prayer times</span><span class="preview-note">Development preview · independent review still open</span>
               <span class="card-cta">Visit Salah <svg class="ui-arrow arrow-right" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h10m-4-4 4 4-4 4"/></svg></span>
             </div>
           </a>
@@ -119,5 +127,35 @@
 <!-- Cookie-free aggregate visit analytics; no saved app data is sent. -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"64748d4a2196434c96e160bd9eeb503d"}'></script>
 <script src="./city-analytics.js" defer></script>
+<dialog id="install-help" class="install-help" aria-labelledby="install-help-title">
+  <h2 id="install-help-title">Save Sirat as an app</h2>
+  <p>Open it again from your home screen or desktop.</p>
+  <ol data-install-platform="ios" hidden>
+    <li>Open this page in <strong>Safari</strong> and tap <strong>Share</strong>.</li>
+    <li>Tap <strong>Add to Home Screen</strong>.</li>
+    <li>Turn on <strong>Open as Web App</strong> if shown, then tap <strong>Add</strong>.</li>
+  </ol>
+  <ol data-install-platform="android" hidden>
+    <li>Open this page in <strong>Chrome</strong>.</li>
+    <li>Open the browser menu and choose <strong>Add to Home screen</strong> or <strong>Install app</strong>.</li>
+    <li>Confirm to add the icon.</li>
+  </ol>
+  <ol data-install-platform="mac" hidden>
+    <li>In <strong>Safari</strong>, choose <strong>File → Add to Dock</strong>.</li>
+    <li>In <strong>Chrome</strong>, use the browser’s install icon or the install option in its menu.</li>
+  </ol>
+  <ol data-install-platform="desktop" hidden>
+    <li>Open this page in <strong>Chrome</strong> or <strong>Edge</strong>.</li>
+    <li>Use the install icon in the address bar or the browser menu’s install option.</li>
+  </ol>
+  <details>
+    <summary>Other devices</summary>
+    <p><strong>iPhone or iPad</strong> · Safari → Share → Add to Home Screen</p>
+    <p><strong>Android</strong> · Chrome menu → Add to Home screen or Install app</p>
+    <p><strong>Mac</strong> · Safari → File → Add to Dock</p>
+    <p><strong>Windows or Linux</strong> · Chrome or Edge → Install app</p>
+  </details>
+  <button class="app-install" type="button" data-close-install autofocus>Done</button>
+</dialog>
 </body>
 </html>

@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Sirat",
+  "short_name": "Sirat",
+  "description": "A home for Return and Salah.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#f2f0e8",
+  "background_color": "#f2f0e8",
+  "icons": [
+    {
+      "src": "./install-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
