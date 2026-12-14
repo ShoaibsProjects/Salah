@@ -1,0 +1,36 @@
+{
+  "id": "./",
+  "name": "Salah",
+  "short_name": "Salah",
+  "description": "Prayer times and a guide to learning salah.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#f7f5ee",
+  "background_color": "#f7f5ee",
+  "icons": [
+    {
+      "src": "./install-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./salah-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Prayer times",
+      "url": "./#times"
+    },
+    {
+      "name": "Learn to pray",
+      "url": "./#learn"
+    }
+  ]
+}

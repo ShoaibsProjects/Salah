@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://static.cloudflareinsights.com/beacon.min.js; worker-src 'self'; connect-src 'self' https://cloudflareinsights.com https://sirat-insights.shoaibtest2.workers.dev; style-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://static.cloudflareinsights.com/beacon.min.js; worker-src 'self'; connect-src 'self' https://cloudflareinsights.com https://sirat-insights.shoaibtest2.workers.dev; style-src 'self'; img-src 'self'; manifest-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <link rel="canonical" href="https://salah-prayer.pages.dev/">
   <link rel="icon" href="./salah-icon.png" type="image/png" sizes="512x512">
@@ -27,18 +27,21 @@
   <meta name="twitter:description" content="A quiet companion for learning salah, returning to prayer and understanding its words, one step at a time.">
   <meta name="twitter:image" content="https://salah-prayer.pages.dev/salah-social.jpg">
   <meta name="twitter:image:alt" content="Salah — prayer, with clarity and care, beside a prayer mat and a person in prayer.">
+  <link rel="manifest" href="./manifest.webmanifest">
   <link rel="stylesheet" href="./style.css">
   <link rel="stylesheet" href="./learn.css">
   <link rel="stylesheet" href="./reading.css">
   <script type="module" src="./reading.js"></script>
   <script type="module" src="./learn.js"></script>
+  <link rel="stylesheet" href="./install.css">
+  <script src="./install.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
   <div class="page">
     <header class="masthead">
       <a class="wordmark" href="./" aria-label="Salah home"><svg class="shared-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="35" cy="17" r="3"/><path d="M16 14h12l3 2M28 15l-5 11h-4M16 14l3 11v9h-5"/><path d="M5 35h35l3 8H8Z"/><path d="M30 41v-2l3-2 3 2v2" stroke-width="1.1"/></g></svg> salah<span class="wordmark-dot">.</span></a>
-      <div class="masthead-tools"><span class="edition">A QUIET COMPANION <span aria-hidden="true">/</span> SIRAT</span><button id="open-reading-settings" class="reading-settings-button" type="button" aria-label="Reading settings" title="Reading settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h7m4 0h5M4 12h3m4 0h9M4 18h9m4 0h3"/><circle cx="13" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="15" cy="18" r="2"/></svg></button></div>
+      <div class="masthead-tools"><span class="edition">A QUIET COMPANION <span aria-hidden="true">/</span> SIRAT</span><button class="app-install" type="button" data-app-install aria-haspopup="dialog" aria-controls="install-help">Install Salah</button><button id="open-reading-settings" class="reading-settings-button" type="button" aria-label="Reading settings" title="Reading settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h7m4 0h5M4 12h3m4 0h9M4 18h9m4 0h3"/><circle cx="13" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="15" cy="18" r="2"/></svg></button></div>
     </header>
     <nav class="collection-trail" aria-label="Sirat app collection"><a href="https://sirat-apps.pages.dev/" aria-label="Explore all apps in Sirat"><svg class="collection-trail-mark" viewBox="0 0 34 38" fill="none" aria-hidden="true"><path d="M4 34V18a13 13 0 0 1 26 0v16M10 34V18a7 7 0 0 1 14 0v16" stroke="currentColor" stroke-width="1.5"/><path d="M1 34h32" stroke="currentColor"/></svg><span class="collection-trail-copy"><strong>Part of Sirat</strong><small>Prayer, remembrance &amp; more</small></span><span class="collection-trail-action">Explore all apps<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h10m-4-4 4 4-4 4"/></svg></span></a></nav>
     <nav class="app-nav" aria-label="Salah sections">
@@ -158,5 +161,35 @@
 <!-- Cookie-free aggregate visit analytics; no saved app data is sent. -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"1eaac5c47a2e4c8ba9aeb4cc44212237"}'></script>
 <script src="./city-analytics.js" defer></script>
+<dialog id="install-help" class="install-help" aria-labelledby="install-help-title">
+  <h2 id="install-help-title">Save Salah as an app</h2>
+  <p>Open it again from your home screen or desktop.</p>
+  <ol data-install-platform="ios" hidden>
+    <li>Open this page in <strong>Safari</strong> and tap <strong>Share</strong>.</li>
+    <li>Tap <strong>Add to Home Screen</strong>.</li>
+    <li>Turn on <strong>Open as Web App</strong> if shown, then tap <strong>Add</strong>.</li>
+  </ol>
+  <ol data-install-platform="android" hidden>
+    <li>Open this page in <strong>Chrome</strong>.</li>
+    <li>Open the browser menu and choose <strong>Add to Home screen</strong> or <strong>Install app</strong>.</li>
+    <li>Confirm to add the icon.</li>
+  </ol>
+  <ol data-install-platform="mac" hidden>
+    <li>In <strong>Safari</strong>, choose <strong>File → Add to Dock</strong>.</li>
+    <li>In <strong>Chrome</strong>, use the browser’s install icon or the install option in its menu.</li>
+  </ol>
+  <ol data-install-platform="desktop" hidden>
+    <li>Open this page in <strong>Chrome</strong> or <strong>Edge</strong>.</li>
+    <li>Use the install icon in the address bar or the browser menu’s install option.</li>
+  </ol>
+  <details>
+    <summary>Other devices</summary>
+    <p><strong>iPhone or iPad</strong> · Safari → Share → Add to Home Screen</p>
+    <p><strong>Android</strong> · Chrome menu → Add to Home screen or Install app</p>
+    <p><strong>Mac</strong> · Safari → File → Add to Dock</p>
+    <p><strong>Windows or Linux</strong> · Chrome or Edge → Install app</p>
+  </details>
+  <button class="app-install" type="button" data-close-install autofocus>Done</button>
+</dialog>
 </body>
 </html>
